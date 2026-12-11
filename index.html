@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xmascradle demo</title>
+<meta name="description" content="Demo videos of xmascradle(), the 2026 Christmas card of the R package christmas. / Vídeos de demostració de xmascradle(), la postal de 2026 del paquet christmas de R. / Vídeos de demostración de xmascradle(), la postal de 2026 del paquete christmas de R.">
+<style>
+  :root {
+    --bg: #fbf8ef;
+    --fg: #23211c;
+    --muted: #6b665a;
+    --card: #ffffff;
+    --line: #e4ddc8;
+    --accent: #8a6d1a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1b1a16;
+      --fg: #ece8db;
+      --muted: #a39d8c;
+      --card: #25231e;
+      --line: #3a372e;
+      --accent: #d9b84f;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  h1 { font-size: 1.7rem; margin: 0 0 4px; }
+  .sub { color: var(--muted); margin: 0 0 24px; }
+  .intro p { margin: 0 0 10px; }
+  .intro span.l { font-weight: 600; color: var(--accent); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+    margin: 20px 0;
+  }
+  .card h2 { font-size: 1.1rem; margin: 0 0 10px; }
+  video { display: block; width: 100%; height: auto; border-radius: 6px; background: #000; }
+  .notice {
+    border-left: 4px solid var(--accent);
+    padding: 4px 0 4px 12px;
+    margin: 28px 0;
+  }
+  .notice p { margin: 0 0 8px; }
+  footer { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 16px; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>xmascradle demo</h1>
+  <p class="sub">Christmas card 2026 &middot; Postal de Navidad 2026 &middot; Postal de Nadal 2026</p>
+
+  <section class="intro">
+    <p><span class="l">EN</span> Three videos of <code>xmascradle()</code>, a Newton's cradle that greets the new year 2027. It is the 2026 card of the R package <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. You do not need R to watch them. This is a temporary page: it will be removed around the end of January 2027. The R code that generates these videos is in the <a href="https://github.com/jobago/xmascradle-demo">repository</a>.</p>
+    <p><span class="l">CA</span> Tres vídeos de <code>xmascradle()</code>, un pèndol de Newton que dona la benvinguda a 2027. És la postal de 2026 del paquet d'R <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. No cal R per veure'ls. Aquesta pàgina és temporal: s'eliminarà cap a finals de gener de 2027. El codi d'R que genera aquests vídeos és al <a href="https://github.com/jobago/xmascradle-demo">repositori</a>.</p>
+    <p><span class="l">ES</span> Tres vídeos de <code>xmascradle()</code>, un péndulo de Newton que da la bienvenida a 2027. Es la postal de 2026 del paquete de R <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. No hace falta R para verlos. Esta página es temporal: se eliminará hacia finales de enero de 2027. El código de R que genera estos vídeos está en el <a href="https://github.com/jobago/xmascradle-demo">repositorio</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2>English</h2>
+    <video controls playsinline preload="metadata" src="videos/xmascradle_eng.mp4">
+      Your browser cannot play this video. <a href="videos/xmascradle_eng.mp4">Download it</a>.
+    </video>
+  </section>
+
+  <section class="card">
+    <h2>Català</h2>
+    <video controls playsinline preload="metadata" src="videos/xmascradle_cat.mp4">
+      El teu navegador no pot reproduir aquest vídeo. <a href="videos/xmascradle_cat.mp4">Descarrega'l</a>.
+    </video>
+  </section>
+
+  <section class="card">
+    <h2>Español</h2>
+    <video controls playsinline preload="metadata" src="videos/xmascradle_spa.mp4">
+      Tu navegador no puede reproducir este vídeo. <a href="videos/xmascradle_spa.mp4">Descárgalo</a>.
+    </video>
+  </section>
+
+  <footer>
+    Jose Barrera-Gómez &middot; <a href="https://jobago.github.io/">jobago.github.io</a> &middot;
+    <a href="https://CRAN.R-project.org/package=christmas">christmas on CRAN</a>
+  </footer>
+</main>
+</body>
+</html>
