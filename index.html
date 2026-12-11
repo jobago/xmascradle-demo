@@ -36,6 +36,8 @@
   .sub { color: var(--muted); margin: 0 0 24px; }
   .intro p { margin: 0 0 10px; }
   .intro span.l { font-weight: 600; color: var(--accent); }
+  .intro a.go { display: block; margin-top: 4px; font-weight: 600; }
+  .card { scroll-margin-top: 16px; }
   .card {
     background: var(--card);
     border: 1px solid var(--line);
@@ -61,26 +63,26 @@
   <p class="sub">Christmas card 2026 &middot; Postal de Navidad 2026 &middot; Postal de Nadal 2026</p>
 
   <section class="intro">
-    <p><span class="l">EN</span> Three videos of <code>xmascradle()</code>, a Newton's cradle that greets the new year 2027. It is the 2026 card of the R package <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. You do not need R to watch them. This is a temporary page: it will be removed around the end of January 2027. The R code that generates these videos is in the <a href="https://github.com/jobago/xmascradle-demo">repository</a>.</p>
-    <p><span class="l">CA</span> Tres vídeos de <code>xmascradle()</code>, un pèndol de Newton que dona la benvinguda a 2027. És la postal de 2026 del paquet d'R <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. No cal R per veure'ls. Aquesta pàgina és temporal: s'eliminarà cap a finals de gener de 2027. El codi d'R que genera aquests vídeos és al <a href="https://github.com/jobago/xmascradle-demo">repositori</a>.</p>
-    <p><span class="l">ES</span> Tres vídeos de <code>xmascradle()</code>, un péndulo de Newton que da la bienvenida a 2027. Es la postal de 2026 del paquete de R <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. No hace falta R para verlos. Esta página es temporal: se eliminará hacia finales de enero de 2027. El código de R que genera estos vídeos está en el <a href="https://github.com/jobago/xmascradle-demo">repositorio</a>.</p>
+    <p><span class="l">EN</span> Three videos of <code>xmascradle()</code>, a Newton's cradle that greets the new year 2027. It is the 2026 card of the R package <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. You do not need R to watch them. This is a temporary page: it will be removed around the end of January 2027. The R code that generates these videos is in the <a href="https://github.com/jobago/xmascradle-demo">repository</a>. <a class="go" href="#video-en">&#9654; Watch the video</a></p>
+    <p><span class="l">CA</span> Tres vídeos de <code>xmascradle()</code>, un pèndol de Newton que dona la benvinguda a 2027. És la postal de 2026 del paquet d'R <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. No cal R per veure'ls. Aquesta pàgina és temporal: s'eliminarà cap a finals de gener de 2027. El codi d'R que genera aquests vídeos és al <a href="https://github.com/jobago/xmascradle-demo">repositori</a>. <a class="go" href="#video-ca">&#9654; Veure el vídeo</a></p>
+    <p><span class="l">ES</span> Tres vídeos de <code>xmascradle()</code>, un péndulo de Newton que da la bienvenida a 2027. Es la postal de 2026 del paquete de R <a href="https://CRAN.R-project.org/package=christmas">christmas</a>. No hace falta R para verlos. Esta página es temporal: se eliminará hacia finales de enero de 2027. El código de R que genera estos vídeos está en el <a href="https://github.com/jobago/xmascradle-demo">repositorio</a>. <a class="go" href="#video-es">&#9654; Ver el vídeo</a></p>
   </section>
 
-  <section class="card">
+  <section class="card" id="video-en">
     <h2>English</h2>
     <video controls playsinline preload="metadata" src="videos/xmascradle_eng.mp4">
       Your browser cannot play this video. <a href="videos/xmascradle_eng.mp4">Download it</a>.
     </video>
   </section>
 
-  <section class="card">
+  <section class="card" id="video-ca">
     <h2>Català</h2>
     <video controls playsinline preload="metadata" src="videos/xmascradle_cat.mp4">
       El teu navegador no pot reproduir aquest vídeo. <a href="videos/xmascradle_cat.mp4">Descarrega'l</a>.
     </video>
   </section>
 
-  <section class="card">
+  <section class="card" id="video-es">
     <h2>Español</h2>
     <video controls playsinline preload="metadata" src="videos/xmascradle_spa.mp4">
       Tu navegador no puede reproducir este vídeo. <a href="videos/xmascradle_spa.mp4">Descárgalo</a>.
